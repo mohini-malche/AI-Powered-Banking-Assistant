@@ -1,48 +1,78 @@
-AI-Powered Banking Assistant -
+# AI-Powered Banking Assistant
 
-A Retrieval-Augmented Generation (RAG) based Banking Assistant developed using Python, Streamlit, ChromaDB, Sentence Transformers, and Phi3.
+An AI-powered Banking Assistant built using Retrieval-Augmented Generation (RAG) architecture. The application enables users to ask banking-related questions based on RBI documents and receive context-aware responses through a Streamlit-based chat interface.
 
-The application allows users to ask questions about banking topics from RBI documents and receive contextual AI-generated answers through a web-based chat interface.
+## Features
 
--------------------------------------------------------------------------xxx-----------------------------------------------------
+- Banking document question answering
+- Retrieval-Augmented Generation (RAG)
+- ChromaDB vector database integration
+- Semantic search using Sentence Transformers
+- Phi3 integration through Ollama
+- Streamlit web interface
+- ChatGPT-style conversational UI
+- Chat history management
+- Clear chat functionality
 
-Features:-
+## Technology Stack
 
-Banking document question answering
-RAG (Retrieval-Augmented Generation)
-ChromaDB vector database
-Semantic search
-Phi3 integration using Ollama
-Streamlit-based web interface
-ChatGPT-style chat UI
-Chat history support
-Clear chat functionality
+- Python
+- Streamlit
+- ChromaDB
+- Sentence Transformers
+- Ollama
+- Phi3
+- PyPDF
+- Retrieval-Augmented Generation (RAG)
 
--------------------------------------------------------------------------xxx-----------------------------------------------------
+## Project Architecture
 
-Technologies Used:-
+RBI PDF Documents
+⬇️
+Document Chunking
+⬇️
+Embedding Generation
+⬇️
+ChromaDB Vector Storage
+⬇️
+Semantic Search
+⬇️
+Phi3 Large Language Model
+⬇️
+Banking Assistant Response
 
-Python
-Streamlit
-Sentence Transformers
-ChromaDB
-Ollama
-Phi3
-PyPDF
-RAG Architecture
-
--------------------------------------------------------------------------xxx-----------------------------------------------------
-
-Run Application :-
+## Installation
 
 Install dependencies:
 
-pip install streamlit chromadb sentence-transformers ollama pypdf
+```bash
+pip install -r requirements.txt
+```
 
-Run application:
+## Run the Application
 
-python -m streamlit run app.py
+```bash
+streamlit run app.py
+```
 
-Open:
+Open the application in your browser:
 
+text
 http://localhost:8501
+
+
+## Sample Output
+
+The repository includes a sample output file:
+
+- Testcases.xlsx
+
+## Future Enhancements
+
+- Voice-enabled banking assistant
+- Multi-language support
+- Secure user authentication
+
+## License
+
+This project is licensed under the MIT License.
